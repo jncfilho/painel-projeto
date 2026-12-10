@@ -1,0 +1,8 @@
+{
+  "name": "painel-projeto",
+  "version": "0.1.0",
+  "description": "Painel lateral com projeto, branch, janela de contexto, limites de 5h e 7 dias e arquivos modificados",
+  "author": { "name": "Joao Campos Filho" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

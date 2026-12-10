@@ -1,0 +1,5 @@
+{
+  "name": "painel-projeto",
+  "owner": { "name": "jncfilho" },
+  "plugins": [{ "name": "painel-projeto", "source": "./" }]
+}
